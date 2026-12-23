@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 import json
 import os
 import html as html_escape
@@ -272,7 +272,7 @@ def build():
                     <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
                     <span>{total_count} Tài nguyên sẵn sàng</span>
                 </span>
-                <a href="https://github.com/AnhTuan30012005/Chia-s-Free-" target="_blank" rel="noopener noreferrer"
+                <a href="https://github.com/tuandev301/Chia-s-Free-" target="_blank" rel="noopener noreferrer"
                    class="px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 transition-colors flex items-center gap-1.5 font-medium font-sans">
                     <i data-lucide="github" class="w-4 h-4"></i>
                     <span class="hidden sm:inline">GitHub</span>
@@ -420,7 +420,7 @@ def build():
     <footer class="bg-white border-t border-slate-200 py-10 px-4 text-center text-xs text-slate-500 space-y-2">
         <div class="font-bold text-slate-900 tracking-tight">STUDIO VAULT • CURATED ASSET PLATFORM</div>
         <div>Tải trực tiếp Google Drive tốc độ tối đa • Không quảng cáo • Tối ưu mọi thiết bị</div>
-        <div class="text-slate-400 font-mono text-[11px] pt-1">© 2025 AnhTuan30012005. All resources curated for creators.</div>
+        <div class="text-slate-400 font-mono text-[11px] pt-1">© 2025 tuandev301. All resources curated for creators.</div>
     </footer>
 
     <!-- INTERACTION LOGIC -->

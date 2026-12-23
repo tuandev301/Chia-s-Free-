@@ -5,7 +5,7 @@
  */
 
 const ALLOWED_ORIGINS = [
-  'https://anhtuan30012005.github.io',
+  'https://tuandev301.github.io',
   'http://localhost:3000',
   'http://localhost:8080',
   'http://127.0.0.1:5500',
@@ -494,7 +494,7 @@ function errorPage(message, status = 403) {
     <div class="badge">Shield Vault Protected</div>
     <h1>Phiếu Tải Không Khả Dụng</h1>
     <p>${message}</p>
-    <a href="https://anhtuan30012005.github.io/Chia-s-Free-/" class="btn">
+    <a href="https://tuandev301.github.io/Chia-s-Free-/" class="btn">
       Quay Lại Thư Viện
     </a>
   </div>
